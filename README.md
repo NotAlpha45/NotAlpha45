@@ -1,18 +1,13 @@
-<!-- 🔧 Replace LINKEDIN_HANDLE with your LinkedIn handle -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Maheen&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Engineer%20%E2%80%A2%20MEng%20%40%20UCalgary&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Maheen&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Engineer%20%E2%80%A2%20Retrieval%20systems%2C%20end%20to%20end&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=4FC3F7&center=true&vCenter=true&width=620&lines=Shipping+production+RAG+systems;Building+agentic+AI+workflows;Researching+retrieval-augmented+classification;Turning+messy+data+into+working+products" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=4FC3F7&center=true&vCenter=true&width=620&lines=Retrieval+at+the+core%2C+full+stack+around+it;Shipping+production+RAG+systems;Data+pipeline+%E2%86%92+API+%E2%86%92+UI;Researching+retrieval-augmented+classification" alt="Typing SVG" /></a>
 
 <p>
   <a href="mailto:mashrurmaheen@gmail.com"><img src="https://img.shields.io/badge/Email-mashrurmaheen%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/LINKEDIN_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/Calgary-Alberta-red?style=for-the-badge&logo=googlemaps&logoColor=white"/>
 </p>
-
-<img src="https://komarev.com/ghpvc/?username=NotAlpha45&label=Profile%20views&color=0e75b6&style=flat" alt="profile views"/>
 
 </div>
 
@@ -23,11 +18,13 @@
 ```python
 class Maheen:
     role       = "AI/ML Engineer"
+    depth      = "Retrieval: RAG, vector search, retrieval-augmented classification"
+    breadth    = ["Data pipelines", "APIs", "Frontends", "Research"]
     education  = ["MEng, Electrical & Software Eng @ University of Calgary",
                   "BSc, Software Engineering @ Islamic University of Technology"]
     base       = "Calgary, AB 🇨🇦"
-    shipped    = ["Production RAG systems", "AI agents & APIs"]
-    research   = ["Multimodal garbage classification (DNDS)", "Asteroid classification"]
+    shipped    = ["Production RAG agent over 1.5M+ records", "AI agents & APIs"]
+    research   = ["Retrieval-augmented classification (DNDS)", "NLP", "Asteroid classification"]
     papers     = 4
     open_to    = ["AI/ML contract & freelance", "Co-op from May 2027", "Remote CA/US"]
 
@@ -35,8 +32,8 @@ class Maheen:
         return "Meaning lives in what you build and what you take responsibility for."
 ```
 
+- 🎯 **Focus:** retrieval is my core — I build the whole system around it, from data pipeline to API to UI
 - 🔭 **Building:** retrieval-augmented systems, agentic workflows, and APIs that hold up in production
-- 🔬 **Research:** Retrieval-Augmented Classification with **Density-Normalized Distance Scoring** (+4.01% macro-F1 over a fusion baseline)
 - 🤝 **Looking for:** AI/ML contract roles and a **May 2027 co-op** (Schulich MEng Internship Program)
 - 📫 **Reach me:** mashrurmaheen@gmail.com
 
@@ -48,7 +45,7 @@ class Maheen:
 
 **Languages & Frameworks**
 
-<img src="https://skillicons.dev/icons?i=py,ts,js,cs,cpp,dotnet,react,fastapi,nodejs&perline=9" />
+<img src="https://skillicons.dev/icons?i=py,ts,js,cs,cpp,dotnet,react,nextjs,fastapi&perline=9" />
 
 **AI / ML**
 
@@ -63,7 +60,7 @@ class Maheen:
 
 **Data, DevOps & Tools**
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,docker,git,github,linux,latex,vscode&perline=9" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,rabbitmq,docker,git,linux,latex&perline=9" />
 
 </div>
 
@@ -73,41 +70,28 @@ class Maheen:
 
 | Project | What it does | Stack |
 |---|---|---|
-| **DNDS Garbage Classifier** | Two-phase multimodal classifier; Phase 2 swaps fusion for retrieval with 5 DNDS scoring variants | PyTorch · MobileNetV3 · DistilBERT · OpenCLIP · ChromaDB |
-| **Grow8** | Community work-experience platform aligned with UN SDG 8 | Full-stack · SQL |
-
-<!-- Pin these repos on your profile, or swap the rows for repo cards:
-<a href="https://github.com/NotAlpha45/REPO"><img src="https://github-readme-stats.vercel.app/api/pin/?username=NotAlpha45&repo=REPO&theme=tokyonight&hide_border=true"/></a>
--->
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=NotAlpha45&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NotAlpha45&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-<img src="https://streak-stats.demolab.com?user=NotAlpha45&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NotAlpha45&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=NotAlpha45&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" />
-
-</div>
+| **Reg-AI** <br/><sub>🔒 production · Kaz Software</sub> | Tax-expert RAG agent over a 1.5M+ record knowledge base; ~90% accuracy on legal-analysis queries; data pipeline rework doubled retrieval speed | Python · FastAPI · LangChain · Agno · Pinecone · Next.js |
+| [**DNDS Classifier**](https://github.com/NotAlpha45/trash-classification-project) | Multimodal garbage classifier; replaces late fusion with retrieval scored by Density-Normalized Distance Scoring — **+4.01% macro-F1** over the fusion baseline | PyTorch · MobileNetV3 · DistilBERT · OpenCLIP · ChromaDB |
+| [**Grow8**](https://github.com/sanjay1509/GROW-8) | Community work-experience platform (UN SDG 8); top contributor on a 6-person team | FastAPI · MySQL (21 tables, triggers) · RabbitMQ · 18 ADRs |
+| [**Requirements Classifier**](https://github.com/NotAlpha45/Classification-of-Software-Requirements) | Transformer embeddings + ensemble pooling to classify software requirements (ICSCA 2026) | Python · Transformers |
+| [**Bangla Cyberbullying**](https://github.com/NotAlpha45/bangla-cyberbullying) | Benchmarking LLMs and classical models on Bangla cyberbullying detection (IEEE SCOReD 2025) | Python · Hugging Face |
 
 ---
 
-## 📚 Research
+## 📚 Publications
 
-- 🧪 **Retrieval-Augmented Classification with Density-Normalized Distance Scoring** — Global DNDS and KDE-DNDS beat a MobileNetV3 + DistilBERT fusion baseline by **+4.01% macro-F1**
-- 🌌 **Asteroid classification** with machine learning
-- 📄 **4 publications** from undergraduate research at IUT
+- 📄 **ICSCA 2026** — Software requirements classification with transformers and ensemble pooling
+- 📄 **IEEE SCOReD 2025** — Bangla cyberbullying detection: benchmarking LLMs
+- 📄 **OzCHI 2025** — Generative AI use among 849 students: survey and statistical modelling
+- 🌌 **Experimental Astronomy** — Two-step asteroid family classification (99%+ accuracy)
 
 ---
 
 <div align="center">
+
+<img src="https://streak-stats.demolab.com?user=NotAlpha45&theme=tokyonight&hide_border=true&hide_current_streak=true" />
+
+<br/><br/>
 
 <i>"Build things that matter. Own what you ship."</i>
 
