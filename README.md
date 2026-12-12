@@ -73,7 +73,8 @@ class Maheen:
 | **Reg-AI** <br/><sub>🔒 production · Kaz Software</sub> | Tax-expert RAG agent over a 1.5M+ record knowledge base; ~90% accuracy on legal-analysis queries; data pipeline rework doubled retrieval speed | Python · FastAPI · LangChain · Agno · Pinecone · Next.js |
 | [**DNDS Classifier**](https://github.com/NotAlpha45/trash-classification-project) | Multimodal garbage classifier; replaces late fusion with retrieval scored by Density-Normalized Distance Scoring — **+4.01% macro-F1** over the fusion baseline | PyTorch · MobileNetV3 · DistilBERT · OpenCLIP · ChromaDB |
 | [**Grow8**](https://github.com/sanjay1509/GROW-8) | Community work-experience platform (UN SDG 8); top contributor on a 6-person team | FastAPI · MySQL (21 tables, triggers) · RabbitMQ · 18 ADRs |
-| [**Requirements Classifier**](https://github.com/NotAlpha45/Classification-of-Software-Requirements) | Transformer embeddings + ensemble pooling to classify software requirements (ICSCA 2026) | Python · Transformers |
+| [**Retrieval Requirements Classifier**](https://github.com/NotAlpha45/RAG-Based-Requirements-Classification) <br/><sub>experiment</sub> | Classifies requirements by kNN voting over a ChromaDB vector store — no trained classifier; compares MPNet vs Qwen3 embeddings | ChromaDB · LangChain · Qwen3-Embedding |
+| [**Requirements Classifier**](https://github.com/NotAlpha45/Classification-of-Software-Requirements) | Transformer models + ensemble pooling to classify software requirements — ICSCA 2026 ([paper source](https://github.com/NotAlpha45/Transformer-Based-Requirement-Classification)) | Python · BERT · DistilBERT · RoBERTa |
 | [**Bangla Cyberbullying**](https://github.com/NotAlpha45/bangla-cyberbullying) | Benchmarking LLMs and classical models on Bangla cyberbullying detection (IEEE SCOReD 2025) | Python · Hugging Face |
 
 ---
